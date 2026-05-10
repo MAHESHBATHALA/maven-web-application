@@ -44,7 +44,18 @@ out.println("Server Host Name :: "+inetAddress.getHostName());
 	</span>
 </div>
 <hr>
-	<p> Service : <a href="services/employee/getEmployeeDetails">Get Employee Details </p>
+	<p> Service : <a href="services/employee/getEmployeeDetails">Get Employee Details</a></p>
+<hr>
+<h2 align="center">Finance Agents</h2>
+<p align="center">AI-powered agents for financial analysis and planning</p>
+<ul>
+  <li><a href="services/finance/agents">List All Finance Agents</a> - Overview of available finance agents</li>
+  <li><a href="services/finance/portfolio">Portfolio Analysis Agent</a> - Portfolio composition, performance, and diversification</li>
+  <li><a href="services/finance/risk">Risk Assessment Agent</a> - Market, credit, and liquidity risk evaluation</li>
+  <li><a href="services/finance/market">Market Research Agent</a> - Market data, trends, and indicators</li>
+  <li><a href="services/finance/report">Financial Reporting Agent</a> - Quarterly and annual financial reports</li>
+  <li><a href="services/finance/budget">Budget Planning Agent</a> - Budget allocation, tracking, and forecasting</li>
+</ul>
 <hr>
 <hr>
 <p align=center>Mithun Technologies - Consultant, Training, Development Center.</p>
